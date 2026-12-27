@@ -1,0 +1,7 @@
+/target
+blackbox.db
+blackbox.db-shm
+blackbox.db-wal
+.env
+
+dist/
